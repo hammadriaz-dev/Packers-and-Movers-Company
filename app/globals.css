@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --navy: #0B1F3A;
+  --orange: #F97316;
+  --orange-dark: #EA6C0A;
+  --cream: #FDF8F3;
+  --gray-light: #F3F4F6;
+  --text-muted: #6B7280;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--cream);
+  color: var(--navy);
+}
+
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+}
